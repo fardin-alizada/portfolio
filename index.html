@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Fardin Alizada | Developer & Designer</title>
@@ -15,7 +16,7 @@
       rel="stylesheet"
     />
 
-    <!-- *****Font Awesome Icons***** -->
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
@@ -26,33 +27,61 @@
   </head>
 
   <body>
-    <!-- =========================
-         NAVIGATION
-    ========================== -->
+    <!-- =========================================
+     HEADER / NAVIGATION
+========================================= -->
 
     <header class="header">
       <div class="container navbar">
-        <a href="#home" class="logo"> FARDIN <span>Alizada.</span> </a>
+        <!-- LOGO -->
 
-        <nav class="nav-links">
+        <a href="#home" class="logo"> FARDIN<span> Alizada.</span> </a>
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav-links" id="navLinks">
           <a href="#home">Home</a>
+
           <a href="#about">About</a>
+
           <a href="#projects">Projects</a>
+
           <a href="#services">Services</a>
+
           <a href="#contact">Contact</a>
         </nav>
 
+        <!-- DESKTOP BUTTON -->
+
         <a href="#contact" class="nav-button"> Let's Talk </a>
+
+        <!-- MOBILE MENU BUTTON -->
+
+        <button
+          class="menu-button"
+          id="menuButton"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
     </header>
 
-    <!-- =========================
-         HERO
-    ========================== -->
+    <!-- =========================================
+     MAIN
+========================================= -->
 
     <main>
+      <!-- =========================================
+     HERO SECTION
+========================================= -->
+
       <section class="hero" id="home">
+        <!-- Background decorations -->
+
         <div class="hero-circle circle-one"></div>
+
         <div class="hero-circle circle-two"></div>
 
         <div class="container hero-container">
@@ -72,28 +101,36 @@
               creating modern, responsive and beautiful digital experiences.
             </p>
 
+            <!-- BUTTONS -->
+
             <div class="hero-buttons">
               <a href="#projects" class="primary-btn">
                 View My Work
+
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
 
               <a href="#about" class="secondary-btn"> About Me </a>
             </div>
 
+            <!-- STATS -->
+
             <div class="stats">
               <div>
                 <strong>20+</strong>
+
                 <span>Projects</span>
               </div>
 
               <div>
                 <strong>5+</strong>
+
                 <span>Skills</span>
               </div>
 
               <div>
                 <strong>100%</strong>
+
                 <span>Passion</span>
               </div>
             </div>
@@ -104,8 +141,9 @@
           <div class="hero-image-area">
             <div class="big-purple-circle"></div>
 
+            <!-- PHOTO -->
+
             <div class="image-card">
-              <!-- YOUR PHOTO -->
               <img
                 src="./images/fardin-as-a front-end.jpeg"
                 alt="Fardin Alizada"
@@ -113,15 +151,16 @@
 
               <div class="image-info">
                 <div>
-                  <strong>Fardin Alizada</strong>
-                  <span>Developer & Designer</span>
+                  <strong> Fardin Alizada </strong>
+
+                  <span> Developer & Designer </span>
                 </div>
 
                 <div class="online"></div>
               </div>
             </div>
 
-            <!-- FLOATING DESIGN CARD -->
+            <!-- DESIGN CARD -->
 
             <div class="floating-card design-card">
               <div class="floating-icon purple">
@@ -129,12 +168,13 @@
               </div>
 
               <div>
-                <strong>Design</strong>
-                <small>Creative UI/UX</small>
+                <strong> Design </strong>
+
+                <small> Creative UI/UX </small>
               </div>
             </div>
 
-            <!-- FLOATING CODE CARD -->
+            <!-- CODE CARD -->
 
             <div class="floating-card code-card">
               <div class="floating-icon blue">
@@ -142,20 +182,23 @@
               </div>
 
               <div>
-                <strong>Code</strong>
-                <small>Modern Web</small>
+                <strong> Code </strong>
+
+                <small> Modern Web </small>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- =========================
-             ABOUT
-        ========================== -->
+      <!-- =========================================
+     ABOUT SECTION
+========================================= -->
 
       <section class="section about" id="about">
         <div class="container about-grid">
+          <!-- ABOUT IMAGE -->
+
           <div class="about-image">
             <img
               src="./images/fardin-as-a front-end.jpeg"
@@ -163,7 +206,7 @@
             />
 
             <div class="experience">
-              <strong>∞</strong>
+              <strong> ∞ </strong>
 
               <span>
                 Learning &
@@ -172,6 +215,8 @@
               </span>
             </div>
           </div>
+
+          <!-- ABOUT CONTENT -->
 
           <div class="about-content">
             <span class="section-label"> ABOUT ME </span>
@@ -191,29 +236,39 @@
               and memorable digital experiences.
             </p>
 
+            <!-- SKILLS -->
+
             <div class="skills">
               <span>HTML</span>
+
               <span>CSS</span>
+
               <span>JavaScript</span>
+
               <span>Figma</span>
+
               <span>UI / UX</span>
+
               <span>Responsive Design</span>
             </div>
 
             <a href="#contact" class="primary-btn">
               Work With Me
+
               <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
         </div>
       </section>
 
-      <!-- =========================
-             PROJECTS
-        ========================== -->
+      <!-- =========================================
+     PROJECTS
+========================================= -->
 
       <section class="section projects" id="projects">
         <div class="container">
+          <!-- SECTION TITLE -->
+
           <div class="section-heading">
             <div>
               <span class="section-label"> MY WORK </span>
@@ -227,6 +282,8 @@
             <p>A few things I've created.</p>
           </div>
 
+          <!-- PROJECTS GRID -->
+
           <div class="projects-grid">
             <!-- PROJECT 1 -->
 
@@ -234,7 +291,7 @@
               <div class="project-image">
                 <img
                   src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=80"
-                  alt="Dashboard"
+                  alt="Fintech dashboard"
                 />
 
                 <span>01</span>
@@ -242,7 +299,7 @@
 
               <div class="project-info">
                 <div>
-                  <small>UI / UX</small>
+                  <small> UI / UX </small>
 
                   <h3>Fintech Dashboard</h3>
                 </div>
@@ -265,7 +322,7 @@
 
               <div class="project-info">
                 <div>
-                  <small>WEB DESIGN</small>
+                  <small> WEB DESIGN </small>
 
                   <h3>Creative Website</h3>
                 </div>
@@ -288,7 +345,7 @@
 
               <div class="project-info">
                 <div>
-                  <small>PRODUCT DESIGN</small>
+                  <small> PRODUCT DESIGN </small>
 
                   <h3>Travel Application</h3>
                 </div>
@@ -303,7 +360,7 @@
               <div class="project-image">
                 <img
                   src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1200&q=80"
-                  alt="Ecommerce"
+                  alt="E-commerce website"
                 />
 
                 <span>04</span>
@@ -311,7 +368,7 @@
 
               <div class="project-info">
                 <div>
-                  <small>DEVELOPMENT</small>
+                  <small> DEVELOPMENT </small>
 
                   <h3>E-commerce Website</h3>
                 </div>
@@ -323,9 +380,9 @@
         </div>
       </section>
 
-      <!-- =========================
-             FEATURED PROJECT
-        ========================== -->
+      <!-- =========================================
+     FEATURED PROJECT
+========================================= -->
 
       <section class="featured">
         <div class="container">
@@ -348,6 +405,7 @@
 
               <a href="#projects" class="white-btn">
                 View Projects
+
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
@@ -355,9 +413,9 @@
         </div>
       </section>
 
-      <!-- =========================
-             SERVICES
-        ========================== -->
+      <!-- =========================================
+     SERVICES
+========================================= -->
 
       <section class="section services" id="services">
         <div class="container">
@@ -373,6 +431,8 @@
           </div>
 
           <div class="services-grid">
+            <!-- SERVICE 1 -->
+
             <div class="service-card">
               <div class="service-icon">
                 <i class="fa-solid fa-pen-nib"></i>
@@ -388,6 +448,8 @@
               <a href="#contact"> Learn More → </a>
             </div>
 
+            <!-- SERVICE 2 -->
+
             <div class="service-card">
               <div class="service-icon">
                 <i class="fa-solid fa-code"></i>
@@ -399,6 +461,8 @@
 
               <a href="#contact"> Learn More → </a>
             </div>
+
+            <!-- SERVICE 3 -->
 
             <div class="service-card">
               <div class="service-icon">
@@ -415,9 +479,9 @@
         </div>
       </section>
 
-      <!-- =========================
-             CONTACT
-        ========================== -->
+      <!-- =========================================
+     CONTACT
+========================================= -->
 
       <section class="contact section" id="contact">
         <div class="container">
@@ -435,8 +499,9 @@
               </p>
             </div>
 
-            <a href="mailt:fardinalizada914@gmial.com" class="contact-btn">
+            <a href="mailto:your-email@example.com" class="contact-btn">
               Get In Touch
+
               <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
@@ -444,23 +509,23 @@
       </section>
     </main>
 
-    <!-- =========================
-         FOOTER
-    ========================== -->
+    <!-- =========================================
+     FOOTER
+========================================= -->
 
     <footer class="footer">
       <div class="container footer-grid">
-        <!-- BRAND -->
+        <!-- FOOTER BRAND -->
 
         <div class="footer-brand">
-          <a href="#home" class="footer-logo"> FARDIN <span>Alizada.</span> </a>
+          <a href="#home" class="footer-logo"> FARDIN<span> Alizada.</span> </a>
 
           <p>
             Fardin Alizada — developer and designer creating modern digital
             experiences.
           </p>
 
-          <!-- SOCIAL ICONS -->
+          <!-- SOCIAL MEDIA -->
 
           <div class="social-icons">
             <!-- LINKEDIN -->
@@ -468,6 +533,7 @@
             <a
               href="https://www.linkedin.com/"
               target="_blank"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
             >
               <i class="fa-brands fa-linkedin-in"></i>
@@ -475,7 +541,12 @@
 
             <!-- GITHUB -->
 
-            <a href="https://github.com/" target="_blank" aria-label="GitHub">
+            <a
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
               <i class="fa-brands fa-github"></i>
             </a>
 
@@ -484,6 +555,7 @@
             <a
               href="https://www.instagram.com/"
               target="_blank"
+              rel="noopener noreferrer"
               aria-label="Instagram"
             >
               <i class="fa-brands fa-instagram"></i>
@@ -494,6 +566,7 @@
             <a
               href="https://www.youtube.com/"
               target="_blank"
+              rel="noopener noreferrer"
               aria-label="YouTube"
             >
               <i class="fa-brands fa-youtube"></i>
@@ -506,10 +579,13 @@
         <div class="footer-column">
           <h4>Explore</h4>
 
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#services">Services</a>
+          <a href="#home"> Home </a>
+
+          <a href="#about"> About </a>
+
+          <a href="#projects"> Projects </a>
+
+          <a href="#services"> Services </a>
         </div>
 
         <!-- SKILLS -->
@@ -517,10 +593,13 @@
         <div class="footer-column">
           <h4>Skills</h4>
 
-          <a href="#about">UI / UX</a>
-          <a href="#about">Web Design</a>
-          <a href="#about">Development</a>
-          <a href="#about">Figma</a>
+          <a href="#about"> UI / UX </a>
+
+          <a href="#about"> Web Design </a>
+
+          <a href="#about"> Development </a>
+
+          <a href="#about"> Figma </a>
         </div>
 
         <!-- CONTACT -->
@@ -528,7 +607,7 @@
         <div class="footer-column">
           <h4>Contact</h4>
 
-          <a href="mailto:fardinalizada914@gmail.com"> Email Me </a>
+          <a href="mailto:your-email@example.com"> Email Me </a>
 
           <a href="#contact"> Start a Project </a>
 
@@ -548,5 +627,11 @@
         </div>
       </div>
     </footer>
+
+    <!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+    <script src="./script.js"></script>
   </body>
 </html>

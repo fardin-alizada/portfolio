@@ -1,6 +1,6 @@
 /* =========================================
    FARDIN ALIZADA PORTFOLIO
-   RESPONSIVE CSS
+   COMPLETE RESPONSIVE CSS
 ========================================= */
 
 /* =========================================
@@ -19,19 +19,28 @@ html {
 
 body {
   font-family: "Inter", sans-serif;
+
   color: #11131b;
+
   background: #ffffff;
+
   line-height: 1.6;
 }
 
 img {
-  width: 100%;
   display: block;
+
+  width: 100%;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
 }
 
 /* =========================================
@@ -40,11 +49,13 @@ a {
 
 :root {
   --primary: #5146e5;
+
   --primary-dark: #3c34b8;
 
   --dark: #0c1228;
 
   --text: #666b7a;
+
   --muted: #999eac;
 
   --light: #f7f7fb;
@@ -54,6 +65,7 @@ a {
   --white: #ffffff;
 
   --radius: 20px;
+
   --large-radius: 30px;
 
   --container: 1160px;
@@ -79,6 +91,7 @@ a {
 
 .header {
   position: absolute;
+
   top: 0;
   left: 0;
   right: 0;
@@ -90,7 +103,9 @@ a {
   height: 82px;
 
   display: flex;
+
   align-items: center;
+
   justify-content: space-between;
 }
 
@@ -98,7 +113,9 @@ a {
 
 .logo {
   font-size: 21px;
+
   font-weight: 800;
+
   letter-spacing: -1px;
 }
 
@@ -110,6 +127,7 @@ a {
 
 .nav-links {
   display: flex;
+
   gap: 32px;
 }
 
@@ -117,6 +135,7 @@ a {
   color: #626673;
 
   font-size: 11px;
+
   font-weight: 600;
 
   transition: 0.3s;
@@ -126,7 +145,7 @@ a {
   color: var(--primary);
 }
 
-/* NAV BUTTON */
+/* DESKTOP BUTTON */
 
 .nav-button {
   height: 42px;
@@ -134,15 +153,19 @@ a {
   padding: 0 19px;
 
   display: flex;
+
   align-items: center;
+
   justify-content: center;
 
   color: white;
+
   background: var(--primary);
 
   border-radius: 9px;
 
   font-size: 11px;
+
   font-weight: 700;
 
   transition: 0.3s;
@@ -150,7 +173,42 @@ a {
 
 .nav-button:hover {
   background: var(--primary-dark);
+
   transform: translateY(-2px);
+}
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.menu-button {
+  display: none;
+
+  width: 42px;
+
+  height: 42px;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 9px;
+
+  color: white;
+
+  background: var(--primary);
+
+  font-size: 18px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.menu-button:hover {
+  background: var(--primary-dark);
 }
 
 /* =========================================
@@ -163,6 +221,7 @@ a {
   min-height: 780px;
 
   display: flex;
+
   align-items: center;
 
   overflow: hidden;
@@ -192,6 +251,7 @@ a {
 
 .hero-content {
   position: relative;
+
   z-index: 5;
 }
 
@@ -203,6 +263,7 @@ a {
   color: var(--primary);
 
   font-size: 10px;
+
   font-weight: 800;
 
   letter-spacing: 1.7px;
@@ -232,10 +293,11 @@ a {
   font-size: 14px;
 }
 
-/* BUTTONS */
+/* HERO BUTTONS */
 
 .hero-buttons {
   display: flex;
+
   gap: 12px;
 
   margin-top: 30px;
@@ -247,17 +309,21 @@ a {
   padding: 0 21px;
 
   display: inline-flex;
+
   align-items: center;
+
   justify-content: center;
 
   gap: 10px;
 
   color: white;
+
   background: var(--primary);
 
   border-radius: 9px;
 
   font-size: 11px;
+
   font-weight: 700;
 
   box-shadow: 0 12px 30px rgba(81, 70, 229, 0.22);
@@ -267,6 +333,7 @@ a {
 
 .primary-btn:hover {
   background: var(--primary-dark);
+
   transform: translateY(-3px);
 }
 
@@ -276,16 +343,21 @@ a {
   padding: 0 21px;
 
   display: inline-flex;
+
   align-items: center;
+
   justify-content: center;
 
   color: #11131b;
+
   background: white;
 
   border: 1px solid var(--border);
+
   border-radius: 9px;
 
   font-size: 11px;
+
   font-weight: 700;
 
   transition: 0.3s;
@@ -293,6 +365,7 @@ a {
 
 .secondary-btn:hover {
   color: var(--primary);
+
   border-color: var(--primary);
 }
 
@@ -308,16 +381,19 @@ a {
 
 .stats div {
   display: flex;
+
   flex-direction: column;
 }
 
 .stats strong {
   font-size: 23px;
+
   font-weight: 800;
 }
 
 .stats span {
   color: var(--muted);
+
   font-size: 10px;
 }
 
@@ -331,7 +407,9 @@ a {
   height: 580px;
 
   display: flex;
+
   align-items: center;
+
   justify-content: center;
 }
 
@@ -339,6 +417,7 @@ a {
   position: absolute;
 
   width: 450px;
+
   height: 450px;
 
   border-radius: 50%;
@@ -348,7 +427,7 @@ a {
   box-shadow: 0 35px 90px rgba(81, 70, 229, 0.25);
 }
 
-/* IMAGE CARD */
+/* PHOTO CARD */
 
 .image-card {
   position: relative;
@@ -368,6 +447,7 @@ a {
 
 .image-card img {
   width: 100%;
+
   height: 440px;
 
   object-fit: cover;
@@ -383,12 +463,15 @@ a {
   padding: 0 20px;
 
   display: flex;
+
   align-items: center;
+
   justify-content: space-between;
 }
 
 .image-info strong {
   display: block;
+
   font-size: 16px;
 }
 
@@ -402,6 +485,7 @@ a {
 
 .online {
   width: 10px;
+
   height: 10px;
 
   border-radius: 50%;
@@ -423,6 +507,7 @@ a {
   padding: 13px;
 
   display: flex;
+
   align-items: center;
 
   gap: 11px;
@@ -450,34 +535,41 @@ a {
 
 .floating-icon {
   width: 40px;
+
   height: 40px;
 
   display: flex;
+
   align-items: center;
+
   justify-content: center;
 
-  border-radius: 10px;
-
   color: var(--primary);
+
   background: #eeecff;
+
+  border-radius: 10px;
 }
 
 .floating-icon.blue {
   color: #1687dc;
+
   background: #e5f4ff;
 }
 
 .design-card {
   left: 0;
+
   top: 80px;
 }
 
 .code-card {
   right: 0;
+
   bottom: 90px;
 }
 
-/* HERO DECORATION */
+/* DECORATION */
 
 .hero-circle {
   position: absolute;
@@ -487,9 +579,11 @@ a {
 
 .circle-one {
   width: 14px;
+
   height: 14px;
 
   top: 150px;
+
   left: 42%;
 
   background: #ffb738;
@@ -497,9 +591,11 @@ a {
 
 .circle-two {
   width: 12px;
+
   height: 12px;
 
   top: 180px;
+
   right: 20%;
 
   background: #e88bab;
@@ -517,6 +613,7 @@ a {
   color: var(--primary);
 
   font-size: 10px;
+
   font-weight: 800;
 
   letter-spacing: 1.5px;
@@ -544,22 +641,25 @@ a {
   height: 570px;
 
   object-fit: cover;
+
   object-position: center 35%;
 
   border-radius: var(--large-radius);
 }
 
-/* EXPERIENCE */
+/* EXPERIENCE CARD */
 
 .experience {
   position: absolute;
 
   right: -25px;
+
   bottom: 35px;
 
   padding: 18px;
 
   display: flex;
+
   align-items: center;
 
   gap: 12px;
@@ -581,10 +681,11 @@ a {
   color: var(--text);
 
   font-size: 10px;
+
   font-weight: 600;
 }
 
-/* ABOUT TEXT */
+/* ABOUT CONTENT */
 
 .about-content h2 {
   max-width: 600px;
@@ -650,6 +751,7 @@ a {
   display: flex;
 
   align-items: flex-end;
+
   justify-content: space-between;
 
   margin-bottom: 45px;
@@ -705,6 +807,7 @@ a {
 
 .project-image img {
   width: 100%;
+
   height: 100%;
 
   object-fit: cover;
@@ -720,13 +823,17 @@ a {
   position: absolute;
 
   top: 17px;
+
   left: 17px;
 
   width: 40px;
+
   height: 40px;
 
   display: flex;
+
   align-items: center;
+
   justify-content: center;
 
   background: white;
@@ -734,6 +841,7 @@ a {
   border-radius: 9px;
 
   font-size: 11px;
+
   font-weight: 800;
 }
 
@@ -753,6 +861,7 @@ a {
   color: var(--primary);
 
   font-size: 8px;
+
   font-weight: 800;
 
   letter-spacing: 1px;
@@ -798,6 +907,7 @@ a {
   inset: 0;
 
   width: 100%;
+
   height: 100%;
 
   object-fit: cover;
@@ -832,6 +942,7 @@ a {
   color: #8dffca;
 
   font-size: 9px;
+
   font-weight: 800;
 
   letter-spacing: 1.5px;
@@ -913,7 +1024,7 @@ a {
   font-size: 13px;
 }
 
-/* SERVICE GRID */
+/* SERVICES GRID */
 
 .services-grid {
   display: grid;
@@ -945,12 +1056,15 @@ a {
 
 .service-icon {
   width: 50px;
+
   height: 50px;
 
   margin-bottom: 22px;
 
   display: flex;
+
   align-items: center;
+
   justify-content: center;
 
   color: var(--primary);
@@ -976,6 +1090,7 @@ a {
   color: var(--primary);
 
   font-size: 11px;
+
   font-weight: 700;
 }
 
@@ -995,6 +1110,7 @@ a {
   display: flex;
 
   align-items: center;
+
   justify-content: space-between;
 
   gap: 40px;
@@ -1011,6 +1127,7 @@ a {
   color: #8dffca;
 
   font-size: 9px;
+
   font-weight: 800;
 
   letter-spacing: 1.5px;
@@ -1048,6 +1165,7 @@ a {
   display: inline-flex;
 
   align-items: center;
+
   justify-content: center;
 
   gap: 10px;
@@ -1059,6 +1177,7 @@ a {
   border-radius: 9px;
 
   font-size: 11px;
+
   font-weight: 700;
 
   white-space: nowrap;
@@ -1122,11 +1241,13 @@ a {
 
 .social-icons a {
   width: 40px;
+
   height: 40px;
 
   display: flex;
 
   align-items: center;
+
   justify-content: center;
 
   color: white;
@@ -1188,6 +1309,7 @@ a {
   display: flex;
 
   align-items: center;
+
   justify-content: space-between;
 
   margin-top: 60px;
@@ -1228,6 +1350,7 @@ a {
 
   .hero-content > p {
     margin-left: auto;
+
     margin-right: auto;
   }
 
@@ -1253,6 +1376,7 @@ a {
 
   .about-content p {
     margin-left: auto;
+
     margin-right: auto;
   }
 
@@ -1286,11 +1410,13 @@ a {
 ========================================= */
 
 @media (max-width: 650px) {
+  /* CONTAINER */
+
   .container {
     width: calc(100% - 28px);
   }
 
-  /* NAVIGATION */
+  /* HEADER */
 
   .header {
     position: relative;
@@ -1299,21 +1425,83 @@ a {
   }
 
   .navbar {
+    position: relative;
+
     height: 70px;
   }
 
-  .nav-links {
+  /* HIDE DESKTOP BUTTON */
+
+  .nav-button {
     display: none;
   }
 
-  .logo {
-    font-size: 18px;
+  /* SHOW MOBILE BUTTON */
+
+  .menu-button {
+    display: flex;
   }
 
-  .nav-button {
-    height: 40px;
+  /* MOBILE NAV */
 
-    padding: 0 14px;
+  .nav-links {
+    position: absolute;
+
+    top: 70px;
+
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0;
+
+    padding: 15px;
+
+    background: white;
+
+    border-radius: 0 0 15px 15px;
+
+    box-shadow: 0 20px 40px rgba(20, 25, 60, 0.12);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: translateY(-10px);
+
+    transition: 0.3s;
+
+    z-index: 1000;
+  }
+
+  /* OPEN MENU */
+
+  .nav-links.active {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(0);
+  }
+
+  /* MOBILE LINKS */
+
+  .nav-links a {
+    width: 100%;
+
+    padding: 14px 12px;
+
+    border-bottom: 1px solid var(--border);
+
+    font-size: 13px;
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none;
   }
 
   /* HERO */
@@ -1365,6 +1553,7 @@ a {
 
   .big-purple-circle {
     width: 290px;
+
     height: 290px;
   }
 
@@ -1378,11 +1567,13 @@ a {
 
   .design-card {
     left: 0;
+
     top: 50px;
   }
 
   .code-card {
     right: 0;
+
     bottom: 45px;
   }
 
@@ -1400,6 +1591,7 @@ a {
 
   .experience {
     right: 10px;
+
     bottom: 20px;
   }
 
