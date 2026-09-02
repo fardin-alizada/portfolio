@@ -2,624 +2,424 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fardin Alizada | Frontend Developer & UI/UX Designer</title>
 
-    <title>Fardin Alizada | Developer & Designer</title>
-
-    <!-- Google Font -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Font Awesome -->
+    <!-- Font Awesome Icons -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
 
-    <!-- CSS -->
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="./stlyle.css" />
   </head>
 
   <body>
-    <!-- =========================================
-     HEADER / NAVIGATION
-========================================= -->
-
+    <!-- FLOATING CREATIVE NAVIGATION -->
     <header class="header">
-      <div class="container navbar">
-        <!-- LOGO -->
-
-        <a href="#home" class="logo"> FARDIN<span> Alizada.</span> </a>
-
-        <!-- NAVIGATION -->
+      <div class="nav-wrapper">
+        <a href="#home" class="logo">
+          <span class="logo-badge">FA</span>
+          <span class="logo-text">FARDIN<span>.dev</span></span>
+        </a>
 
         <nav class="nav-links" id="navLinks">
-          <a href="#home">Home</a>
-
-          <a href="#about">About</a>
-
-          <a href="#projects">Projects</a>
-
-          <a href="#services">Services</a>
-
-          <a href="#contact">Contact</a>
+          <a href="#home" class="nav-item active">Home</a>
+          <a href="#about" class="nav-item">About</a>
+          <a href="#projects" class="nav-item">Projects</a>
+          <a href="#services" class="nav-item">Services</a>
+          <a href="#contact" class="nav-item">Contact</a>
         </nav>
 
-        <!-- DESKTOP BUTTON -->
+        <div class="nav-actions">
+          <a href="mailto:fardinalizada914@gmail.com" class="nav-button">
+            <span>Let's Talk</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
 
-        <a href="#contact" class="nav-button"> Let's Talk </a>
+          <button class="menu-button" id="menuButton" aria-label="Open menu">
+            <i class="fa-solid fa-bars-staggered"></i>
+          </button>
+        </div>
+      </div>
 
-        <!-- MOBILE MENU BUTTON -->
-
-        <button
-          class="menu-button"
-          id="menuButton"
-          aria-label="Open menu"
-          aria-expanded="false"
-        >
-          <i class="fa-solid fa-bars"></i>
-        </button>
+      <!-- Mobile Drawer Nav -->
+      <div class="mobile-drawer" id="mobileDrawer">
+        <a href="#home" class="nav-item">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#services" class="nav-item">Services</a>
+        <a href="#contact" class="nav-item">Contact</a>
       </div>
     </header>
 
-    <!-- =========================================
-     MAIN
-========================================= -->
-
     <main>
-      <!-- =========================================
-     HERO SECTION
-========================================= -->
-
+      <!-- HERO SECTION -->
       <section class="hero" id="home">
-        <!-- Background decorations -->
-
-        <div class="hero-circle circle-one"></div>
-
-        <div class="hero-circle circle-two"></div>
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
 
         <div class="container hero-container">
-          <!-- HERO TEXT -->
-
           <div class="hero-content">
-            <span class="eyebrow"> HELLO, I'M FARDIN ALIZADA </span>
+            <div class="badge">
+              <span class="pulse-dot"></span> Available for new projects
+            </div>
 
-            <h1>
-              I create
-              <span>digital</span>
-              experiences.
-            </h1>
+            <h1>Crafting <span>digital</span> experiences that matter.</h1>
 
             <p>
-              I'm Fardin Alizada, a developer and designer passionate about
-              creating modern, responsive and beautiful digital experiences.
+              I'm Fardin Alizada — a developer and designer specializing in
+              building high-performance, aesthetically refined websites and web
+              applications.
             </p>
-
-            <!-- BUTTONS -->
 
             <div class="hero-buttons">
               <a href="#projects" class="primary-btn">
-                View My Work
-
-                <i class="fa-solid fa-arrow-right"></i>
+                Explore Projects
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
-
-              <a href="#about" class="secondary-btn"> About Me </a>
+              <a href="#about" class="secondary-btn">More About Me</a>
             </div>
 
-            <!-- STATS -->
-
             <div class="stats">
-              <div>
+              <div class="stat-item">
                 <strong>20+</strong>
-
-                <span>Projects</span>
+                <span>Projects Done</span>
               </div>
-
-              <div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
                 <strong>5+</strong>
-
-                <span>Skills</span>
+                <span>Core Tech Stack</span>
               </div>
-
-              <div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
                 <strong>100%</strong>
-
-                <span>Passion</span>
+                <span>Client Satisfaction</span>
               </div>
             </div>
           </div>
 
-          <!-- HERO IMAGE -->
-
           <div class="hero-image-area">
-            <div class="big-purple-circle"></div>
-
-            <!-- PHOTO -->
-
-            <div class="image-card">
+            <div class="image-frame">
               <img
                 src="./images/fardin-as-a front-end.jpeg"
                 alt="Fardin Alizada"
               />
-
-              <div class="image-info">
+              <div class="status-tag">
+                <span class="online-indicator"></span>
                 <div>
-                  <strong> Fardin Alizada </strong>
-
-                  <span> Developer & Designer </span>
+                  <strong>Fardin Alizada</strong>
+                  <small>Frontend Dev & Designer</small>
                 </div>
-
-                <div class="online"></div>
               </div>
             </div>
-
-            <!-- DESIGN CARD -->
 
             <div class="floating-card design-card">
-              <div class="floating-icon purple">
-                <i class="fa-solid fa-pen-ruler"></i>
+              <div class="icon-box purple">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
               </div>
-
               <div>
-                <strong> Design </strong>
-
-                <small> Creative UI/UX </small>
+                <strong>UI/UX Design</strong>
+                <small>Figma & Systems</small>
               </div>
             </div>
 
-            <!-- CODE CARD -->
-
             <div class="floating-card code-card">
-              <div class="floating-icon blue">
+              <div class="icon-box cyan">
                 <i class="fa-solid fa-code"></i>
               </div>
-
               <div>
-                <strong> Code </strong>
-
-                <small> Modern Web </small>
+                <strong>Clean Code</strong>
+                <small>Modern JS Frameworks</small>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- =========================================
-     ABOUT SECTION
-========================================= -->
-
+      <!-- ABOUT SECTION -->
       <section class="section about" id="about">
         <div class="container about-grid">
-          <!-- ABOUT IMAGE -->
-
           <div class="about-image">
-            <img
-              src="./images/fardin-as-a front-end.jpeg"
-              alt="Fardin Alizada"
-            />
-
-            <div class="experience">
-              <strong> ∞ </strong>
-
-              <span>
-                Learning &
-                <br />
-                Creating
-              </span>
+            <div class="about-img-wrapper">
+              <img
+                src="./images/fardin-as-a front-end.jpeg"
+                alt="Fardin Alizada"
+              />
+            </div>
+            <div class="experience-badge">
+              <span class="exp-icon">∞</span>
+              <div>
+                <strong>Continuous Growth</strong>
+                <small>Learning & Innovating Daily</small>
+              </div>
             </div>
           </div>
 
-          <!-- ABOUT CONTENT -->
-
           <div class="about-content">
-            <span class="section-label"> ABOUT ME </span>
-
+            <span class="section-label">ABOUT ME</span>
             <h2>
-              I'm Fardin Alizada, I turn ideas into
-              <span>digital reality.</span>
+              Turning complex problems into <span>intuitive solutions.</span>
             </h2>
 
             <p>
-              I enjoy creating websites that look beautiful, feel smooth and
-              work perfectly across every device.
+              I bridge the gap between design and technical execution. I craft
+              interfaces that don't just look visually compelling, but are fast,
+              responsive, and accessible across every platform.
             </p>
 
-            <p>
-              I combine creative design with clean development to build useful
-              and memorable digital experiences.
-            </p>
-
-            <!-- SKILLS -->
-
-            <div class="skills">
-              <span>HTML</span>
-
-              <span>CSS</span>
-
-              <span>JavaScript</span>
-
-              <span>Figma</span>
-
-              <span>UI / UX</span>
-
-              <span>Responsive Design</span>
+            <div class="skills-wrapper">
+              <span class="skills-title">Core Skills & Tools:</span>
+              <div class="skills">
+                <span>HTML5 / CSS3</span>
+                <span>JavaScript (ES6+)</span>
+                <span>Figma</span>
+                <span>UI/UX Architecture</span>
+                <span>Responsive Web</span>
+                <span>Git & Workflow</span>
+              </div>
             </div>
 
-            <a href="#contact" class="primary-btn">
-              Work With Me
-
+            <a href="mailto:fardinalizada914@gmail.com" class="primary-btn">
+              Let's Collaborate
               <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
         </div>
       </section>
 
-      <!-- =========================================
-     PROJECTS
-========================================= -->
-
+      <!-- PROJECTS SECTION -->
       <section class="section projects" id="projects">
         <div class="container">
-          <!-- SECTION TITLE -->
-
           <div class="section-heading">
             <div>
-              <span class="section-label"> MY WORK </span>
-
-              <h2>
-                Selected
-                <span>projects.</span>
-              </h2>
+              <span class="section-label">PORTFOLIO</span>
+              <h2>Featured <span>Work.</span></h2>
             </div>
-
-            <p>A few things I've created.</p>
+            <p>Hand-picked web applications and UI designs.</p>
           </div>
-
-          <!-- PROJECTS GRID -->
 
           <div class="projects-grid">
-            <!-- PROJECT 1 -->
-
-            <article class="project">
+            <article class="project-card">
               <div class="project-image">
-                <img src="./images/project01.png" alt="sign in page" />
-
-                <span>01</span>
+                <img src="./images/project01.png" alt="Auth Portal" />
+                <span class="project-num">01</span>
               </div>
-
               <div class="project-info">
-                <div>
-                  <small> UI / UX </small>
-
-                  <h3>Sign In Page</h3>
-                </div>
-
-                <p>Modern sign-in page with smooth animations.</p>
+                <small>UI / UX DESIGN</small>
+                <h3>Modern Auth Portal</h3>
+                <p>
+                  Clean single-page authentication interface with subtle
+                  micro-interactions.
+                </p>
               </div>
             </article>
 
-            <!-- PROJECT 2 -->
-
-            <article class="project">
+            <article class="project-card">
               <div class="project-image">
-                <img src="./images/project02.png" alt="Creative website" />
-
-                <span>02</span>
+                <img src="./images/project02.png" alt="Agency Website" />
+                <span class="project-num">02</span>
               </div>
-
               <div class="project-info">
-                <div>
-                  <small> WEB DESIGN </small>
-
-                  <h3>Creative Website</h3>
-                </div>
-
-                <p>Clean portfolio website for creatives.</p>
+                <small>WEB DEVELOPMENT</small>
+                <h3>Creative Agency Portfolio</h3>
+                <p>
+                  A sleek, content-focused portfolio designed for modern
+                  agencies.
+                </p>
               </div>
             </article>
 
-            <!-- PROJECT 3 -->
-
-            <article class="project">
+            <article class="project-card">
               <div class="project-image">
-                <img src="./images/project03.png" alt="Travel application" />
-
-                <span>03</span>
+                <img src="./images/project03.png" alt="Minimal App" />
+                <span class="project-num">03</span>
               </div>
-
               <div class="project-info">
-                <div>
-                  <small> portfolio webpage </small>
-
-                  <h3>Modern Portfolio</h3>
-                </div>
-
-                <p>A modern portfolio website for a creative professional.</p>
+                <small>FRONTEND DEV</small>
+                <h3>Minimalist Web Application</h3>
+                <p>
+                  High-speed responsive web platform engineered for scalability.
+                </p>
               </div>
             </article>
 
-            <!-- PROJECT 4 -->
-
-            <article class="project">
+            <article class="project-card">
               <div class="project-image">
-                <img src="./images/project04.png" alt="Designrup website" />
-
-                <span>04</span>
+                <img src="./images/project04.png" alt="Designrup" />
+                <span class="project-num">04</span>
               </div>
-
               <div class="project-info">
-                <div>
-                  <small> DEVELOPMENT </small>
-
-                  <h3>Designrup Website</h3>
-                </div>
-
-                <p>Responsive website design for a creative agency.</p>
+                <small>FULL WORKFLOW</small>
+                <h3>Designrup Platform</h3>
+                <p>
+                  End-to-end design and frontend development for a digital
+                  agency.
+                </p>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- =========================================
-     FEATURED PROJECT
-========================================= -->
-
-      <section class="featured">
-        <div class="container">
-          <div class="featured-box">
-            <img
-              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=80"
-              alt="Creative office"
-            />
-
-            <div class="featured-overlay"></div>
-
-            <div class="featured-content">
-              <small> FEATURED PROJECT </small>
-
-              <h2>The Future of Web Design.</h2>
-
-              <p>
-                Beautiful design, thoughtful experiences and clean technology.
-              </p>
-
-              <a href="#projects" class="white-btn">
-                View Projects
-
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =========================================
-     SERVICES
-========================================= -->
-
+      <!-- SERVICES SECTION -->
       <section class="section services" id="services">
         <div class="container">
           <div class="center-heading">
-            <span class="section-label"> WHAT I DO </span>
-
-            <h2>
-              My
-              <span>services.</span>
-            </h2>
-
-            <p>Everything you need to create a strong digital presence.</p>
+            <span class="section-label">WHAT I DO</span>
+            <h2>Services & <span>Solutions.</span></h2>
+            <p>End-to-end digital services tailored to scale your vision.</p>
           </div>
 
           <div class="services-grid">
-            <!-- SERVICE 1 -->
-
             <div class="service-card">
               <div class="service-icon">
                 <i class="fa-solid fa-pen-nib"></i>
               </div>
-
-              <h3>UI / UX Design</h3>
-
+              <h3>UI/UX Design</h3>
               <p>
-                Clean, modern and user-friendly interfaces designed with
-                purpose.
+                Human-centered user interface designs paired with seamless
+                interactive prototyping in Figma.
               </p>
-
-              <a href="#contact"> Learn More → </a>
+              <a href="mailto:fardinalizada914@gmail.com" class="link-arrow"
+                >Inquire Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
             </div>
 
-            <!-- SERVICE 2 -->
+            <div class="service-card">
+              <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Frontend Development</h3>
+              <p>
+                Responsive, lightning-fast web engineering built using clean
+                HTML5, modern CSS, and JavaScript.
+              </p>
+              <a href="mailto:fardinalizada914@gmail.com" class="link-arrow"
+                >Inquire Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </div>
 
             <div class="service-card">
               <div class="service-icon">
-                <i class="fa-solid fa-code"></i>
+                <i class="fa-solid fa-layer-group"></i>
               </div>
-
-              <h3>Web Development</h3>
-
-              <p>Fast, responsive and modern websites built with clean code.</p>
-
-              <a href="#contact"> Learn More → </a>
-            </div>
-
-            <!-- SERVICE 3 -->
-
-            <div class="service-card">
-              <div class="service-icon">
-                <i class="fa-solid fa-palette"></i>
-              </div>
-
-              <h3>Creative Design</h3>
-
-              <p>Strong visual design that makes digital products memorable.</p>
-
-              <a href="#contact"> Learn More → </a>
+              <h3>Creative Strategy</h3>
+              <p>
+                Structured web architecture and creative solutions to make your
+                digital brand memorable.
+              </p>
+              <a href="mailto:fardinalizada914@gmail.com" class="link-arrow"
+                >Inquire Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- =========================================
-     CONTACT
-========================================= -->
-
+      <!-- CONTACT SECTION -->
       <section class="contact section" id="contact">
         <div class="container">
           <div class="contact-box">
-            <div>
-              <small> HAVE A PROJECT? </small>
-
-              <h2>
-                Let's build something
-                <span>great.</span>
-              </h2>
-
+            <div class="contact-text">
+              <span class="section-label">HAVE A PROJECT IN MIND?</span>
+              <h2>Let's build something <span>extraordinary.</span></h2>
               <p>
-                Have an idea? Let's turn it into a beautiful digital experience.
+                Have an idea or opportunity? Send me a message and let's get
+                started.
               </p>
             </div>
-
             <a href="mailto:fardinalizada914@gmail.com" class="contact-btn">
               Get In Touch
-
-              <i class="fa-solid fa-arrow-right"></i>
+              <i class="fa-solid fa-paper-plane"></i>
             </a>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- =========================================
-     FOOTER
-========================================= -->
-
+    <!-- FOOTER -->
     <footer class="footer">
       <div class="container footer-grid">
-        <!-- FOOTER BRAND -->
-
         <div class="footer-brand">
-          <a href="#home" class="footer-logo"> FARDIN<span> Alizada.</span> </a>
-
+          <a href="#home" class="logo">
+            <span class="logo-badge">FA</span>
+            <span class="logo-text">FARDIN<span>.dev</span></span>
+          </a>
           <p>
-            Fardin Alizada — developer and designer creating modern digital
-            experiences.
+            Building meaningful, modern digital experiences with code and
+            design.
           </p>
-
-          <!-- SOCIAL MEDIA -->
-
           <div class="social-icons">
-            <!-- LINKEDIN -->
-
             <a
               href="https://www.linkedin.com/"
               target="_blank"
-              rel="noopener noreferrer"
               aria-label="LinkedIn"
-            >
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-
-            <!-- GITHUB -->
-
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
             <a
               href="https://github.com/fardin-alizada/fardin-alizada"
               target="_blank"
-              rel="noopener noreferrer"
               aria-label="GitHub"
-            >
-              <i class="fa-brands fa-github"></i>
-            </a>
-
-            <!-- INSTAGRAM -->
-
+              ><i class="fa-brands fa-github"></i
+            ></a>
             <a
               href="https://www.instagram.com/"
               target="_blank"
-              rel="noopener noreferrer"
               aria-label="Instagram"
-            >
-              <i class="fa-brands fa-instagram"></i>
-            </a>
-
-            <!-- YOUTUBE -->
-
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
             <a
               href="https://www.youtube.com/"
               target="_blank"
-              rel="noopener noreferrer"
               aria-label="YouTube"
-            >
-              <i class="fa-brands fa-youtube"></i>
-            </a>
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
           </div>
         </div>
 
-        <!-- EXPLORE -->
-
         <div class="footer-column">
-          <h4>Explore</h4>
-
-          <a href="#home"> Home </a>
-
-          <a href="#about"> About </a>
-
-          <a href="#projects"> Projects </a>
-
-          <a href="#services"> Services </a>
+          <h4>Navigation</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
         </div>
 
-        <!-- SKILLS -->
-
         <div class="footer-column">
-          <h4>Skills</h4>
-
-          <a href="#about"> UI / UX </a>
-
-          <a href="#about"> Web Design </a>
-
-          <a href="#about"> Development </a>
-
-          <a href="#about"> Figma </a>
+          <h4>Expertise</h4>
+          <a href="#about">UI/UX Design</a>
+          <a href="#about">Frontend Dev</a>
+          <a href="#about">Prototyping</a>
+          <a href="#about">Web Architecture</a>
         </div>
-
-        <!-- CONTACT -->
 
         <div class="footer-column">
           <h4>Contact</h4>
-
-          <a href="mailto:your-email@example.com"> Email Me </a>
-
-          <a href="#contact"> Start a Project </a>
-
-          <a href="#contact"> Let's Talk → </a>
+          <a href="mailto:fardinalizada914@gmail.com"
+            >fardinalizada914@gmail.com</a
+          >
+          <a href="mailto:fardinalizada914@gmail.com">Start a Project</a>
         </div>
       </div>
 
-      <!-- FOOTER BOTTOM -->
-
       <div class="container footer-bottom">
         <p>© 2026 Fardin Alizada. All rights reserved.</p>
-
-        <div>
-          <a href="#"> Privacy Policy </a>
-
-          <a href="#"> Terms of Service </a>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
         </div>
       </div>
     </footer>
 
-    <!-- =========================================
-     JAVASCRIPT
-========================================= -->
-
+    <!-- Script -->
     <script src="./script.js"></script>
   </body>
 </html>

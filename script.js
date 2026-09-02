@@ -1,166 +1,40 @@
-/* =========================================
-   FARDIN ALIZADA PORTFOLIO
-   MOBILE MENU JAVASCRIPT
-========================================= */
+document.addEventListener('DOMContentLoaded', () => {
+  // Dynamic Active Navigation Item on Scroll
+  const sections = document.querySelectorAll('section');
+  const navItems = document.querySelectorAll('.nav-item');
 
+  window.addEventListener('scroll', () => {
+    let currentSection = '';
 
-// Get the menu button
-const menuButton = document.getElementById("menuButton");
-
-
-// Get the navigation
-const navLinks = document.getElementById("navLinks");
-
-
-// Get the hamburger icon
-const menuIcon = menuButton.querySelector("i");
-
-
-
-/* =========================================
-   OPEN / CLOSE MOBILE MENU
-========================================= */
-
-menuButton.addEventListener("click", function () {
-
-
-    // Add or remove "active"
-    navLinks.classList.toggle("active");
-
-
-    // Check if menu is open
-
-    const isOpen =
-        navLinks.classList.contains("active");
-
-
-    // Change hamburger icon to X
-
-    if (isOpen) {
-
-        menuIcon.classList.remove("fa-bars");
-
-        menuIcon.classList.add("fa-xmark");
-
-        menuButton.setAttribute(
-            "aria-label",
-            "Close menu"
-        );
-
-        menuButton.setAttribute(
-            "aria-expanded",
-            "true"
-        );
-
-    }
-
-
-    // Change X back to hamburger
-
-    else {
-
-        menuIcon.classList.remove("fa-xmark");
-
-        menuIcon.classList.add("fa-bars");
-
-        menuButton.setAttribute(
-            "aria-label",
-            "Open menu"
-        );
-
-        menuButton.setAttribute(
-            "aria-expanded",
-            "false"
-        );
-
-    }
-
-});
-
-
-
-/* =========================================
-   CLOSE MENU WHEN LINK IS CLICKED
-========================================= */
-
-const links =
-    navLinks.querySelectorAll("a");
-
-
-links.forEach(function(link) {
-
-
-    link.addEventListener("click", function() {
-
-
-        // Close menu
-
-        navLinks.classList.remove("active");
-
-
-        // Change X back to hamburger
-
-        menuIcon.classList.remove("fa-xmark");
-
-        menuIcon.classList.add("fa-bars");
-
-
-        // Accessibility
-
-        menuButton.setAttribute(
-            "aria-label",
-            "Open menu"
-        );
-
-        menuButton.setAttribute(
-            "aria-expanded",
-            "false"
-        );
-
+    sections.forEach((section) => {
+      const sectionTop = section.offsetTop;
+      if (window.scrollY >= sectionTop - 180) {
+        currentSection = section.getAttribute('id');
+      }
     });
 
-});
+    navItems.forEach((item) => {
+      item.classList.remove('active');
+      if (item.getAttribute('href') === `#${currentSection}`) {
+        item.classList.add('active');
+      }
+    });
+  });
 
+  // Mobile Menu Toggle
+  const menuButton = document.getElementById('menuButton');
+  const mobileDrawer = document.getElementById('mobileDrawer');
 
+  if (menuButton && mobileDrawer) {
+    menuButton.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('active');
+    });
 
-/* =========================================
-   CLOSE MENU WHEN CLICKING OUTSIDE
-========================================= */
-
-document.addEventListener("click", function(event) {
-
-
-    const clickedInsideMenu =
-        navLinks.contains(event.target);
-
-
-    const clickedButton =
-        menuButton.contains(event.target);
-
-
-    if (
-        !clickedInsideMenu &&
-        !clickedButton
-    ) {
-
-        navLinks.classList.remove("active");
-
-
-        menuIcon.classList.remove("fa-xmark");
-
-        menuIcon.classList.add("fa-bars");
-
-
-        menuButton.setAttribute(
-            "aria-label",
-            "Open menu"
-        );
-
-        menuButton.setAttribute(
-            "aria-expanded",
-            "false"
-        );
-
-    }
-
+    // Close mobile drawer when clicking a link
+    mobileDrawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.remove('active');
+      });
+    });
+  }
 });
